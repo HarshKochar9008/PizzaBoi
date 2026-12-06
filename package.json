@@ -15,10 +15,12 @@
     "@types/uuid": "^9.0.2",
     "ahooks": "^3.7.4",
     "axios": "^1.2.1",
+    "dotenv": "^8.2.0",
     "firebase": "^11.10.0",
     "gh-pages": "^5.0.0",
     "lodash.debounce": "^4.0.8",
     "mongodb": "^6.17.0",
+    "node-fetch": "^3.3.2",
     "qs": "^6.11.0",
     "razorpay": "^2.9.6",
     "react": "^18.2.0",
@@ -34,8 +36,8 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "node api.js && react-scripts start",
-    "build": "node api.js && react-scripts build",
+    "start": "node initiate && react-scripts start",
+    "build": "node initiate && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "deploy": "gh-pages -d build",
